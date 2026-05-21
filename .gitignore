@@ -1,0 +1,24 @@
+# CMake build output
+build/
+out/
+.cmake/
+
+# Compiled output
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+
+# IDE / editor
+.vs/
+*.user
+*.suo
+.vscode/
+*.code-workspace
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
